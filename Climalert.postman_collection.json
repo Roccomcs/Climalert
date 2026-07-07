@@ -1,0 +1,97 @@
+{
+  "info": {
+    "name": "Climalert API",
+    "description": "Collection para pruebas del Sistema de Monitoreo Climático y Alertas",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/health",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "health"
+          ]
+        },
+        "description": "Verifica que el servicio está activo y funcionando"
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener Clima Actual",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/clima/actual",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clima",
+            "actual"
+          ]
+        },
+        "description": "Obtiene la última medición climática disponible"
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener Histórico de Clima",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/clima",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "clima"
+          ]
+        },
+        "description": "Obtiene el registro histórico de todas las mediciones climáticas recolectadas"
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener Alertas Generadas",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/alertas",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "alertas"
+          ]
+        },
+        "description": "Obtiene el registro de todas las alertas generadas por condiciones climáticas críticas"
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+
+### IntelliJ IDEA ###
+../Climalert/.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+### Env / secretos ###
+.env
+application-local.properties
+application-local.yml
+
+### Claude Code (config local) ###
+.claude/settings.local.json
+
+### Sistema ###
+.DS_Store
+Thumbs.db
